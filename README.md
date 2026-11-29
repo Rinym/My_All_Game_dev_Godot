@@ -15,7 +15,7 @@ Some projects are small experiments, some are university projects, and some are 
 
 Feel free to explore the projects, check out their source code, and give them a try!
 
-🌐 **[Play My Games!!](https://rinym.github.io)**
+🌐 **[Play My Games!!](https://rinym.github.io/My_All_Game_dev_Godot/)**
 
 ---
 
